@@ -2,6 +2,10 @@
 
 [![CC BY-SA 4.0][cc-by-sa-shield]][cc-by-sa]
 
+
+![My homelab setup](images/homelab.jpg)
+
+
 ## License
 
 This work is licensed under a
